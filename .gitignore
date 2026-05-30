@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+dist/
+build/
+.venv/
+venv/
+.DS_Store
+
+# Local reports and drafts
+maintainer-report.md
+codex-oss-application.md
+
+# Sensitive local artifacts
+keys/
+clients/
+*.pem
+*.key
+*.p12
+*.mobileconfig
+*.conf
+*.env
+*.env.*
+!.env.example
+
