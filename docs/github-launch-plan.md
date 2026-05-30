@@ -11,11 +11,11 @@ Use this once a public GitHub repository exists.
 
 ## Push commands
 
-Replace `YOUR_GITHUB_USERNAME` with your GitHub username.
+The commands below target the `Simuchu` GitHub account.
 
 ```bash
 cd "/Users/jiangyongchu/Desktop/2026/节点搭建/oss-maintainer-kit"
-git remote add origin https://github.com/YOUR_GITHUB_USERNAME/oss-maintainer-kit.git
+git remote add origin https://github.com/Simuchu/oss-maintainer-kit.git
 git push -u origin main
 git push origin v0.1.0
 ```
@@ -55,4 +55,3 @@ Apply after these are true:
 - At least 3 roadmap issues are open.
 - At least 1 maintenance PR is merged.
 - The application packet has a real GitHub URL and no fake adoption metrics.
-
