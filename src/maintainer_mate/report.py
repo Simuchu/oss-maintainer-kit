@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import json
-from datetime import UTC, datetime
+from datetime import datetime, timezone
 
 from .models import ScanResult
 
@@ -18,7 +18,7 @@ def render_markdown(result: ScanResult) -> str:
     lines: list[str] = [
         f"# Maintainer Report: {result.project_name}",
         "",
-        f"- Generated: {datetime.now(UTC).date().isoformat()}",
+        f"- Generated: {datetime.now(timezone.utc).date().isoformat()}",
         f"- Repository: `{result.root}`",
         f"- Files scanned: {result.files_scanned}",
         f"- Maintainer readiness score: **{result.score()}/100**",
@@ -138,4 +138,3 @@ def _list_or_empty(items: list[str], empty: str) -> list[str]:
 
 def _severity_rank(severity: str) -> int:
     return {"high": 0, "medium": 1, "low": 2}.get(severity, 3)
-
